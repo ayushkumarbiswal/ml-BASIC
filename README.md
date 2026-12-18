@@ -2,7 +2,7 @@
 
 **A BASIC for the age of machine learning.**
 
-In 1964, BASIC set out to make the computer something everyone could program, not only specialists. ml-BASIC sets out to do the same for machine learning: to make it something anyone who can write a loop can build, read, check and question, from a first `if` rule to the ideas behind neural networks.
+In 1964, BASIC set out to make the computer something everyone could program, not only specialists. ml-BASIC sets out to do the same for machine learning: to make it something anyone who can write a loop can: build, read, check and question, from a first `if` rule to the ideas behind neural networks.
 
 It is a Python library that teaches machine learning through ordinary programming. A model is a function from a record to an answer. Training is a loop. A decision tree is a stack of `if` statements you can print and read. The maths arrives only when a lesson needs it, from counting to calculus, and every model can be shown as plain code. It is meant for classrooms and for small real projects, the way BASIC and COBOL once were.
 
@@ -34,7 +34,7 @@ What we lost was not a language. It was the habit of asking *how does it actuall
 
 ### Standing on the shoulders of giants
 
-In 1675 Isaac Newton wrote to Robert Hooke that if he had seen further, it was by standing on the shoulders of giants, an image that goes back to Bernard of Chartres in the twelfth century. ml-BASIC does not invent the ideas it teaches. It stands on three sets of shoulders:
+In 1675 Isaac Newton wrote to Robert Hooke that if he had seen further, it was by standing on the shoulders of giants. ml-BASIC does not invent the ideas it teaches. It stands on three sets of shoulders:
 
 - **Kemeny and Kurtz**, and everyone who wrote a BASIC: the conviction that the first step should be easy, and that a beginner's language can still build real things.
 - **The teachers of machine learning**: Hinton's lectures, Ng's course, Mitchell's *Machine Learning*, *An Introduction to Statistical Learning*, Géron, Grus, Segaran, Serrano, and Goodfellow, Bengio and Courville's *Deep Learning*. The learning path follows the order these agree on, and every lesson names where to read more.
